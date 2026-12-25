@@ -47,7 +47,7 @@ def load_knowledge_base(filename):
     tfidf_matrix = vectorizer.fit_transform(search_corpus)
     return parsed_sections, vectorizer, tfidf_matrix
 
-sections, vectorizer, tfidf_matrix = load_knowledge_base("diet_advising.txt")
+sections, vectorizer, tfidf_matrix = load_knowledge_base("Diet_Advising.txt")
 
 def get_diet_advice(user_query):
     query_vec = vectorizer.transform([user_query])
